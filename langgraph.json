@@ -1,0 +1,8 @@
+{
+    "$schema": "https://langra.ph/schema.json",
+    "dependencies":["."],
+    "env":{},
+    "graphs":{
+        "search_agent": "my_agent.agents.search_agent:search_agent"
+    }
+}
