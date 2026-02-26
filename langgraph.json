@@ -3,6 +3,7 @@
     "dependencies":["."],
     "env":{},
     "graphs":{
-        "search_agent": "my_agent.agents.search_agent:search_agent"
+        "search_agent": "my_agent.agents.search_agent:search_agent",
+        "lead_agent": "my_agent.agents.lead_agent:lead_agent"
     }
 }
